@@ -52,7 +52,7 @@ const MainSection: React.FC = () => {
           Step into <br className="max-lg:hidden" /> the <br className="hidden max-[400px]:block" /> world of <br className="max-lg:hidden" />sports
         </h1>
         <div className="w-[90%] flex justify-between items-center mt-[100px] max-[1700px]:mt-8 lg:flex-col max-lg:mx-auto max-lg:gap-x-8 max-lg:w-[90%] max-[500px]:flex-col max-[500px]:gap-y-5 max-[1060px]:mt-24 max-[600px]:mt-14 max-[600px]:w-full">
-          <button
+          {/* <button
             onClick={handleJoinWaitlist2}
             className="hidden lg:block w-full capitalize text-xl text-white bg-[#12956B] px-14 py-3 rounded-[4rem] mt-6 max-[1060px]:px-8 max-lg:w-full max-xl:mt-4 max-[1060px]:py-4 max-[1060px]:text-lg max-[1097px]:mt-0 max-lg:px-2"
           >
@@ -63,7 +63,7 @@ const MainSection: React.FC = () => {
             className="lg:hidden w-full capitalize rounded-3xl sm:rounded-[4rem] text-lg text-white bg-[#12956B] px-8 py-7 max-[500px]:w-[100%] max-[600px]:py-5 max-[600px]:px-4 max-[500px]:py-2"
           >
             Download Beta
-          </button>
+          </button> */}
           <button
             onClick={scrollToCommunity}
             className="w-full text-xl flex items-center justify-center text-white border-white border-2 rounded-[4rem] lg:mt-6 max-lg:w-full max-[1060px]:py-4 max-[600px]:py-2 max-[500px]:border-none max-[500px]:font-medium max-[400px]:w-full max-[400px]:py-0"
@@ -91,7 +91,7 @@ const MainSection: React.FC = () => {
       </div>
 
       {/* Popup Modal (only on larger devices) */}
-      <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} />
+      {/* <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} /> */}
     </div>
   );
 };

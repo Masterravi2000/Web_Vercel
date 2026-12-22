@@ -67,56 +67,54 @@ export default function Footer() {
         </h1>
 
         <div className="absolute w-full top-[-80px] px-24 max-[900px]:px-4">
-  <div className="bg-white mx-auto rounded-2xl px-12 py-8 flex items-center justify-between gap-x-10 max-w-8xl w-full shadow-xl max-[1100px]:flex-col max-[1100px]:justify-center max-[1100px]:w-[90%] max-[400px]:px-4 max-[400px]:w-[95%] max-[400px]:mx-auto">
-    
-    {/* Text Section */}
-    <div className="w-full text-left">
-      <h1
-        className="text-4xl font-medium max-[900px]:text-3xl max-[400px]:text-xl text-black"
-        style={{ fontFamily: 'Krona One' }}
-      >
-       Strength is more than a platform!
-      </h1>
-      <p className="font-medium mt-5 max-[400px]:text-sm text-black">
-       Join the Strength beta where the future of the sports world begins.<br className="max-[400px]:hidden" />
-      </p>
-    </div>
+          <div className="bg-white mx-auto rounded-2xl px-12 py-8 flex items-center justify-between gap-x-10 max-w-8xl w-full shadow-xl max-[1100px]:flex-col max-[1100px]:justify-center max-[1100px]:w-[90%] max-[400px]:px-4 max-[400px]:w-[95%] max-[400px]:mx-auto">
 
-    {/* Download Buttons */}
-<div className="flex gap-6 justify-center mt-6 max-w-full px-4 sm:px-8 md:px-0">
-  <a
-    href="https://apps.apple.com/us/app/strength-ultimate-sports-app/id6738089180" // Replace with real App Store link
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center gap-3 bg-black text-white rounded-xl shadow-md
+            <div className="w-full text-left">
+              <h1
+                className="text-4xl font-medium max-[900px]:text-3xl max-[400px]:text-xl text-black"
+                style={{ fontFamily: 'Krona One' }}
+              >
+                Strength is more than a platform!
+              </h1>
+              {/* <p className="font-medium mt-5 max-[400px]:text-sm text-black">
+                Join the Strength beta where the future of the sports world begins.<br className="max-[400px]:hidden" />
+              </p> */}
+            </div>
+
+            <div className="flex gap-6 justify-center max-w-full px-4 sm:px-8 md:px-0">
+              {/* <a
+                href="https://apps.apple.com/us/app/strength-ultimate-sports-app/id6738089180" // Replace with real App Store link
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 bg-black text-white rounded-xl shadow-md
                py-3 px-6 sm:py-4 sm:px-10 md:px-12
                hover:bg-gray-900 transition-colors duration-200
                min-w-[140px]"
-  >
-    <FaApple className="text-2xl sm:text-3xl" />
-    <div className="text-left leading-tight">
-      <p className="text-sm font-semibold whitespace-nowrap">App Store</p>
-    </div>
-  </a>
+              >
+                <FaApple className="text-2xl sm:text-3xl" />
+                <div className="text-left leading-tight">
+                  <p className="text-sm font-semibold whitespace-nowrap">App Store</p>
+                </div>
+              </a> */}
 
-  <a
-    href="https://play.google.com/store/apps/details?id=strength.net.in" // Replace with real Play Store link
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center gap-3 bg-black text-white rounded-xl shadow-md
+              <a
+                href="https://play.google.com/store/apps/details?id=strength.net.in" // Replace with real Play Store link
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 bg-black text-white rounded-xl shadow-md
                py-3 px-6 sm:py-4 sm:px-10 md:px-12
                hover:bg-gray-900 transition-colors duration-200
                min-w-[140px]"
-  >
-    <FaGooglePlay className="text-2xl sm:text-3xl" />
-    <div className="text-left leading-tight">
-      <p className="text-sm font-semibold whitespace-nowrap">Play Store</p>
-    </div>
-  </a>
-</div>
+              >
+                {/* <FaGooglePlay className="text-2xl sm:text-3xl" /> */}
+                <div className="text-left leading-tight">
+                  <p className="text-sm font-semibold whitespace-nowrap">Comming soon...</p>
+                </div>
+              </a>
+            </div>
 
-  </div>
-</div>
+          </div>
+        </div>
       </footer>
     </div>
   )

@@ -58,7 +58,7 @@ const Navbar: React.FC = () => {
         <NavLink href="/contactus">Contact</NavLink>
         <NavLink href="/about">About us</NavLink>
         {/* <NavLink href="/c">Articles</NavLink> */}
-        <div>
+        {/* <div>
           <button
             onClick={handleJoinWaitlist2}
             id="joinWaitlistButton1"
@@ -66,9 +66,9 @@ const Navbar: React.FC = () => {
           >
             {isJoining ? 'Download Beta...' : 'Download Beta'}
           </button>
-        </div>
-        <JoinWaitlistModal isOpen={isModalOpen} onClose={closeModal} />
-        <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} />
+        </div> */}
+        {/* <JoinWaitlistModal isOpen={isModalOpen} onClose={closeModal} />
+        <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} /> */}
       </div>
     </nav>
   )

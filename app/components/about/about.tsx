@@ -58,7 +58,7 @@ export default function AboutSection() {
               </h2>
             </div>
           </div>
-  <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} />
+  {/* <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} /> */}
           {/* Middle 4 columns - Two cards stacked */}
           <div className="col-span-12 lg:col-span-4 grid grid-rows-2 gap-1" data-aos="zoom-in-up">
             <FeatureCard

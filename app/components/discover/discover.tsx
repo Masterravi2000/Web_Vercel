@@ -46,7 +46,7 @@ const SportsCommunitySection: FC = () => {
         <div className="absolute inset-0 bg-emerald-800 rounded-lg translate-x-2 translate-y-2" />
         
 {/* Main button */}
-<button 
+{/* <button 
   onClick={handleJoinWaitlist2}
   className="relative bg-white px-6 py-3 rounded-lg border border-black/10 flex items-center gap-4 text-lg font-medium hover:translate-x-1 hover:translate-y-1 transition-transform">
   {isJoining ? 'Downloading...' : 'Download Beta'}
@@ -67,9 +67,9 @@ const SportsCommunitySection: FC = () => {
       />
     </svg>
   </span>
-</button>
+</button> */}
         </div>
-  <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} />
+  {/* <JoinWaitlistModal2 isOpen={isModalOpen2} onClose={closeModal2} /> */}
     </div>
       <div className="relative w-[85%] h-auto mt-16 mx-auto" data-delay="400" data-aos="zoom-in-up">
         <Image
